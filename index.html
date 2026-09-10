@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Moataz Ahmed — Full-Stack and Backend Developer portfolio.">
+  <meta name="theme-color" content="#07101f">
+  <title>Moataz Ahmed | Full-Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Moataz Ahmed home"><span>MA</span><b>Moataz Ahmed</b></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="#education" data-en="Education" data-ar="التعليم">Education</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="languageToggle" type="button" aria-label="Switch language">AR</button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Switch to light mode">☼</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-en="FULL-STACK · BACKEND · SOFTWARE ENGINEERING" data-ar="تطوير شامل · باك إند · هندسة برمجيات">FULL-STACK · BACKEND · SOFTWARE ENGINEERING</p>
+        <h1><span data-en="Building useful products" data-ar="أبني منتجات مفيدة">Building useful products</span><br><em data-en="from idea to interface." data-ar="من الفكرة إلى الواجهة.">from idea to interface.</em></h1>
+        <p class="hero-text" data-en="I’m Moataz Ahmed, a Computer Science student and MEAN Stack developer based in Giza, Egypt. I build responsive interfaces, reliable REST APIs, and secure workflows that solve real problems." data-ar="أنا معتز أحمد، طالب علوم حاسب ومطور MEAN Stack من الجيزة، مصر. أبني واجهات متجاوبة وواجهات REST API موثوقة وتدفقات عمل آمنة لحل المشكلات الحقيقية.">I’m Moataz Ahmed, a Computer Science student and MEAN Stack developer based in Giza, Egypt. I build responsive interfaces, reliable REST APIs, and secure workflows that solve real problems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects" data-en="Explore my work ↗" data-ar="استكشف مشاريعي ↗">Explore my work ↗</a>
+          <a class="button secondary" href="cv.pdf" download data-en="Download CV ↓" data-ar="تحميل السيرة الذاتية ↓">Download CV ↓</a>
+        </div>
+        <div class="hero-meta"><span><i></i><span data-en="Open to internship opportunities" data-ar="متاح لفرص التدريب">Open to internship opportunities</span></span><span>Giza, Egypt</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame"><img src="profile.jpg" alt="Moataz Ahmed beside the Nile at night"></div>
+        <div class="floating-card"><strong>03</strong><span data-en="featured projects" data-ar="مشاريع مميزة">featured projects</span></div>
+        <div class="code-card"><span>const</span> developer = <b>"Moataz"</b>;</div>
+      </div>
+    </section>
+
+    <section class="stats-strip"><div><strong>MEAN</strong><span data-en="Primary stack" data-ar="التقنية الأساسية">Primary stack</span></div><div><strong>3rd</strong><span data-en="Year CS student" data-ar="طالب علوم حاسب - الفرقة الثالثة">Year CS student</span></div><div><strong>∞</strong><span data-en="Always learning" data-ar="تعلم مستمر">Always learning</span></div></section>
+
+    <section class="section two-column" id="about">
+      <div class="section-label"><span>01 /</span><b data-en="ABOUT" data-ar="نبذة">ABOUT</b></div>
+      <div class="section-content about-content"><h2 data-en="A developer focused on the complete flow." data-ar="مطور يهتم بدورة المنتج كاملة.">A developer focused on the complete flow.</h2><p data-en="I enjoy turning requirements into working products, from database models and secure endpoints to responsive Angular interfaces. My backend work includes JWT authentication, role-based authorization, validation, file uploads, middleware, centralized error handling, and paginated API responses." data-ar="أستمتع بتحويل المتطلبات إلى منتجات تعمل فعليًا، بدايةً من نماذج قواعد البيانات والواجهات الآمنة حتى واجهات Angular المتجاوبة. تشمل خبرتي في الباك إند المصادقة باستخدام JWT، والصلاحيات حسب الأدوار، والتحقق من البيانات، ورفع الملفات، والـMiddleware، ومعالجة الأخطاء، وواجهات API التي تدعم Pagination.">I enjoy turning requirements into working products, from database models and secure endpoints to responsive Angular interfaces. My backend work includes JWT authentication, role-based authorization, validation, file uploads, middleware, centralized error handling, and paginated API responses.</p><p data-en="On the frontend, I use Angular standalone components, Reactive Forms, route guards, HttpClient, lazy loading, and SCSS to build structured user experiences." data-ar="وفي الواجهة الأمامية أستخدم Angular Standalone Components وReactive Forms وRoute Guards وHttpClient وLazy Loading وSCSS لبناء تجارب مستخدم منظمة.">On the frontend, I use Angular standalone components, Reactive Forms, route guards, HttpClient, lazy loading, and SCSS to build structured user experiences.</p></div>
+    </section>
+
+    <section class="section two-column" id="skills">
+      <div class="section-label"><span>02 /</span><b data-en="SKILLS" data-ar="المهارات">SKILLS</b></div>
+      <div class="section-content"><h2 data-en="Tools I use to build." data-ar="الأدوات التي أستخدمها للبناء.">Tools I use to build.</h2><div class="skills-grid">
+        <article><span class="skill-index">A</span><h3 data-en="Frontend" data-ar="الواجهة الأمامية">Frontend</h3><p>Angular · TypeScript · Reactive Forms · Routing & Guards · HttpClient · HTML · CSS · SCSS · Responsive Design</p></article>
+        <article><span class="skill-index">B</span><h3 data-en="Backend" data-ar="الواجهة الخلفية">Backend</h3><p>Node.js · Express.js · REST APIs · JWT Authentication · Role-Based Access · Middleware · Validation · Multer</p></article>
+        <article><span class="skill-index">C</span><h3 data-en="Data, AI & Tools" data-ar="البيانات والذكاء الاصطناعي والأدوات">Data, AI & Tools</h3><p>MongoDB · Mongoose · MySQL · NLP · Computer Vision · Robotics · Git & GitHub · Postman · C++ · Python · Algorithms · OOP</p></article>
+      </div></div>
+    </section>
+
+    <section class="section two-column" id="projects">
+      <div class="section-label"><span>03 /</span><b data-en="SELECTED WORK" data-ar="أعمال مختارة">SELECTED WORK</b></div>
+      <div class="section-content"><h2 data-en="Projects built around real workflows." data-ar="مشاريع مبنية حول احتياجات حقيقية.">Projects built around real workflows.</h2><div class="project-list">
+        <article class="project-card featured"><div class="project-number">01</div><div class="project-main"><span class="tag" data-en="LATEST PROJECT" data-ar="أحدث مشروع">LATEST PROJECT</span><h3>Scholarship Atlas</h3><p data-en="Scholarship Management System" data-ar="نظام إدارة المنح الدراسية">Scholarship Management System</p><div class="project-description" data-en="A MEAN Stack platform for Student, Employee, and Admin workflows, covering scholarship discovery, applications, review, user management, dashboards, audit logs, and notifications." data-ar="منصة MEAN Stack تدعم أدوار الطالب والموظف والمدير، وتشمل اكتشاف المنح والتقديم والمراجعة وإدارة المستخدمين ولوحات التحكم وسجلات التدقيق والإشعارات.">A MEAN Stack platform for Student, Employee, and Admin workflows, covering scholarship discovery, applications, review, user management, dashboards, audit logs, and notifications.</div><div class="tech-row">Angular · TypeScript · Node.js · Express.js · MongoDB · JWT</div><a class="project-link" href="https://github.com/amotaz668-create/Scholarship_project" target="_blank" rel="noreferrer" data-en="View repository ↗" data-ar="عرض المستودع ↗">View repository ↗</a></div></article>
+        <article class="project-card"><div class="project-number">02</div><div class="project-main"><span class="tag" data-en="BACKEND API" data-ar="واجهة خلفية">BACKEND API</span><h3>Road to Glory</h3><p data-en="Event Management REST API" data-ar="واجهة REST لإدارة الفعاليات">Event Management REST API</p><div class="project-description" data-en="An MVC-based API with Admin, Organizer, and Attendee roles, event approval, reservations, digital tickets, attendance, feedback, activity logs, and analytics." data-ar="واجهة API مبنية بنمط MVC مع أدوار المدير والمنظم والحاضر، واعتماد الفعاليات والحجوزات والتذاكر الرقمية والحضور والتقييمات والتحليلات.">An MVC-based API with Admin, Organizer, and Attendee roles, event approval, reservations, digital tickets, attendance, feedback, activity logs, and analytics.</div><div class="tech-row">Node.js · Express.js · MongoDB · Mongoose · JWT</div><a class="project-link" href="https://github.com/amotaz668-create/Road-to-Glory" target="_blank" rel="noreferrer" data-en="View repository ↗" data-ar="عرض المستودع ↗">View repository ↗</a></div></article>
+        <article class="project-card"><div class="project-number">03</div><div class="project-main"><span class="tag" data-en="BACKEND API" data-ar="واجهة خلفية">BACKEND API</span><h3>Course Management</h3><p data-en="Course Management REST API" data-ar="واجهة REST لإدارة الكورسات">Course Management REST API</p><div class="project-description" data-en="A modular course API with Admin, Manager, and User authorization, secure CRUD operations, request validation, file uploads, pagination, and tested API flows." data-ar="واجهة دورات تعليمية منظمة مع صلاحيات المدير والمسؤول والمستخدم، وعمليات CRUD آمنة والتحقق من الطلبات ورفع الملفات وPagination واختبارات API.">A modular course API with Admin, Manager, and User authorization, secure CRUD operations, request validation, file uploads, pagination, and tested API flows.</div><div class="tech-row">Node.js · Express.js · MongoDB · Multer · Postman</div><a class="project-link" href="https://github.com/amotaz668-create/Course-Management-REST-API" target="_blank" rel="noreferrer" data-en="View repository ↗" data-ar="عرض المستودع ↗">View repository ↗</a></div></article>
+      </div></div>
+    </section>
+
+    <section class="section two-column" id="education">
+      <div class="section-label"><span>04 /</span><b data-en="EDUCATION" data-ar="التعليم">EDUCATION</b></div>
+      <div class="section-content"><h2 data-en="Learning through study and practice." data-ar="أتعلم بالدراسة والتطبيق.">Learning through study and practice.</h2><div class="timeline"><div><span>Current</span><h3 data-en="Bachelor of Computer Science" data-ar="بكالوريوس علوم الحاسب">Bachelor of Computer Science</h3><p>Higher Technological Institute · <span data-en="Third-year student" data-ar="طالب بالفرقة الثالثة">Third-year student</span></p></div><div><span>2026</span><h3 data-en="MEAN Stack Development Training" data-ar="تدريب تطوير MEAN Stack">MEAN Stack Development Training</h3><p>National Telecommunication Institute</p></div><div><span>2026</span><h3 data-en="Robotics and Computer Vision Training" data-ar="تدريب الروبوتات والرؤية الحاسوبية">Robotics and Computer Vision Training</h3><p>Electronics Research Institute · <a class="inline-link" href="certificate.jpg" target="_blank" rel="noreferrer" data-en="View certificate ↗" data-ar="عرض الشهادة ↗">View certificate ↗</a></p></div></div></div>
+    </section>
+
+    <section class="certificate-band section"><div><span class="eyebrow" data-en="CERTIFICATE OF COMPLETION" data-ar="شهادة إتمام">CERTIFICATE OF COMPLETION</span><h2 data-en="Robotics · ERI · Summer Training Program 2026" data-ar="الروبوتات · ERI · البرنامج التدريبي الصيفي 2026">Robotics · ERI · Summer Training Program 2026</h2><p data-en="A practical training experience in Robotics and Computer Vision at the Electronics Research Institute." data-ar="تدريب عملي في مجال الروبوتات والرؤية الحاسوبية داخل معهد بحوث الإلكترونيات.">A practical training experience in Robotics and Computer Vision at the Electronics Research Institute.</p></div><a class="button secondary" href="certificate.jpg" target="_blank" rel="noreferrer" data-en="Open certificate ↗" data-ar="فتح الشهادة ↗">Open certificate ↗</a></section>
+
+    <section class="section contact-section" id="contact"><div class="section-label"><span>05 /</span><b data-en="CONTACT" data-ar="تواصل معي">CONTACT</b></div><div class="section-content contact-content"><h2 data-en="Looking for a full-stack or backend intern?" data-ar="هل تبحث عن متدرب Full-Stack أو Backend؟">Looking for a full-stack or backend intern?</h2><p data-en="I’m open to internship opportunities where I can contribute to real products and keep improving with an experienced engineering team." data-ar="أنا متاح لفرص التدريب التي أساهم فيها في منتجات حقيقية وأتطور مع فريق هندسي ذي خبرة.">I’m open to internship opportunities where I can contribute to real products and keep improving with an experienced engineering team.</p><div class="contact-links"><a href="mailto:amotaz668@gmail.com">amotaz668@gmail.com</a><a href="https://github.com/amotaz668-create" target="_blank" rel="noreferrer">GitHub ↗</a><a href="tel:+201012145594">+20 101 214 5594</a></div></div></section>
+  </main>
+
+  <footer><span>© 2026 Moataz Ahmed</span><a href="#home" data-en="Back to top ↑" data-ar="العودة للأعلى ↑">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
